@@ -8,9 +8,9 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Aedura - Next-Gen AI Summit 2025",
+  title: "Aedura - Next-Gen AI ERP",
   description:
-    "Join the Next-Gen AI Summit featuring AI leaders, workshops, and networking opportunities. Discover Aedura, your AI study coach for schools and students.",
+    "The all-in-one AI-powered school management and learning platform built for modern K-12 institutions.",
   generator: "v0.app",
   icons: {
     icon: [
